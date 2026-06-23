@@ -1,0 +1,16 @@
+#skip{
+
+    a{
+        position: absolute;
+        left: 10px;
+        top: -100px;
+        z-index: 101;
+        background-color: var(--black);
+        color: var(--white);
+        padding: 10px 30px;
+
+        &:focus{top: 10px;}
+        // #skip > a:focus{top: 10px;}
+    }
+}
+
